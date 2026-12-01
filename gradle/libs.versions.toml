@@ -23,7 +23,7 @@ jme3-effects = { module = "org.jmonkeyengine:jme3-effects", version.ref = "jme" 
 jme3-jogg = { module = "org.jmonkeyengine:jme3-jogg", version.ref = "jme" }
 jme3-plugins = { module = "org.jmonkeyengine:jme3-plugins", version.ref = "jme" }
 jme3-terrain = { module = "org.jmonkeyengine:jme3-terrain", version.ref = "jme" }
-jme3-testdata = { module = "org.jmonkeyengine:jme3-testdata", version.ref = "jme" }
+jme3-testdata = "org.jmonkeyengine:jme3-testdata:2026-10-31-3"
 jme3-testdata-old = "org.jmonkeyengine:jme3-testdata:3.1.0-stable"
 
 jme3-utilities-nifty = "com.github.stephengold:jme3-utilities-nifty:0.9.37"
