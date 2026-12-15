@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2024 jMonkeyEngine
+ * Copyright (c) 2019-2026 jMonkeyEngine
  * All rights reserved.
  *
  * Redistribution and use in source and binary forms, with or without
@@ -665,6 +665,7 @@ public class New6Dof extends Constraint {
      * @param rotationOrder the desired order (not null)
      */
     public void setRotationOrder(RotationOrder rotationOrder) {
+        this.rotationOrder = rotationOrder;
         long constraintId = nativeId();
         int rotOrder = rotationOrder.ordinal();
         setRotationOrder(constraintId, rotOrder);
