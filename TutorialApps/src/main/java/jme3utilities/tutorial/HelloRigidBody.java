@@ -1,5 +1,5 @@
 /*
- Copyright (c) 2020-2025 Stephen Gold
+ Copyright (c) 2020-2026 Stephen Gold
  All rights reserved.
 
  Redistribution and use in source and binary forms, with or without
@@ -107,7 +107,7 @@ public class HelloRigidBody extends SimpleApplication {
         ball1.setPhysicsLocation(new Vector3f(1f, 1f, 0f));
         ball2.setPhysicsLocation(new Vector3f(5f, 1f, 0f));
 
-        // Set ball #2 on a collision course with ball #1:
+        // Put ball #2 on a collision course with ball #1:
         ball2.applyCentralImpulse(new Vector3f(-25f, 0f, 0f));
 
         // BulletAppState drives the physics simulation...

@@ -946,6 +946,9 @@ public class New6Dof extends Constraint {
         gatherMotors();
     }
 
+    /**
+     * Allocate and initialize references to all motors, during joint creation.
+     */
     private void gatherMotors() {
         assert rotationMotor == null;
         assert translationMotor == null;
